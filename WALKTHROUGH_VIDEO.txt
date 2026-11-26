@@ -1,0 +1,5 @@
+WALKTHROUGH VIDEO URL (required):
+
+[Replace this line with a public 3–5 minute Loom, YouTube, Vimeo, or Google Drive video link before submission.]
+
+Suggested recording flow: 1) create and format a document, 2) verify autosave/reopen, 3) import a .md file, 4) share the sample or a new draft from Aadi with Marcus and switch to Marcus, 5) summarize mock-auth and collaboration tradeoffs, implementation decisions, and AI-assisted verification.
