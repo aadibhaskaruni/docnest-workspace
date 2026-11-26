@@ -1,7 +1,8 @@
+import express from "express";
 import { createApp } from "./server/_core/app";
 
-// Vercel's Express runtime invokes this application for incoming requests.
-// The build output is bundled into the function so the same app also serves the SPA.
-const app = createApp({ serveFrontend: true });
+// Vercel detects this direct Express app and runs it as a serverless function.
+const app = express();
+createApp({ app, serveFrontend: true });
 
 export default app;
