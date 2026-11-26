@@ -3,11 +3,12 @@
 ## Included
 
 - [x] Application source code for the React + TypeScript client, Express/tRPC API, and Drizzle data model.
-- [x] `README.md` with setup/run and reviewer test-account instructions.
+- [x] `README.md` with setup/run, reviewer test-account instructions, and Vercel runtime requirements.
 - [x] `ARCHITECTURE.md` with architecture, priorities, and tradeoffs.
 - [x] `AI_WORKFLOW.md` describing AI use and verification.
 - [x] `SUBMISSION.md` (this inventory).
-- [ ] Live product URL: replace with the confirmed published URL before submission.
+- [x] Private GitHub source repository: https://github.com/aadibhaskaruni/docnest-workspace
+- [ ] Live product URL: Vercel Git connection and runtime database configuration still need to be completed and verified.
 - [ ] `WALKTHROUGH_VIDEO.txt` with a public 3–5 minute video URL; replace the placeholder before submission.
 - [ ] Screenshots or demo GIF if reviewer setup needs extra explanation; not required for this one-page web app once live deployment is available.
 
@@ -23,11 +24,11 @@ These are application demo identities, not passwords or real sign-in accounts.
 
 ## Status
 
-**Working:** create, rename, browser editing, basic rich-text formatting, autosave/manual save, reopen from persistent storage, `.txt`/`.md` import, seeded owner/share identities, sharing grants, distinct owned/shared lists, validation, HTML allowlist, unit tests, local setup and architecture/AI notes.
+**Working:** create, rename, browser editing, basic rich-text formatting, autosave/manual save, reopen from persistent storage, `.txt`/`.md` import, seeded owner/share identities, sharing grants, distinct owned/shared lists, validation, HTML allowlist, unit tests, local setup and architecture/AI notes. The Vercel Express entrypoint builds, TypeScript checks pass, and all 12 tests pass.
 
-**Incomplete until verified:** fresh-database migrations, live deployment, published URL, and recording/publicly sharing the walkthrough video. Real authentication and multi-user concurrent editing are not implemented by design.
+**Incomplete until verified:** public Vercel deployment, production database reachability, published URL, and recording/publicly sharing the walkthrough video. Vercel’s GitHub app currently returns no repositories for the new private repository. Real authentication and multi-user concurrent editing are not implemented by design.
 
-**Next 2–4 hours:** add real authentication and server-derived user identity; protect against concurrent edit overwrites; improve editor accessibility and import/export; consider collaboration presence only after conflict handling is in place.
+**Next 2–4 hours:** complete Vercel’s GitHub repository access and deployment; configure a runtime database reachable from Vercel without exposing its URL in source; verify the production demo; record and publish the walkthrough; submit the public Drive folder link through the portal. Real authentication and conflict protection remain future work if scope permits.
 
 ## Links to fill before portal submission
 

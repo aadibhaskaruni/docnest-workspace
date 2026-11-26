@@ -32,6 +32,12 @@ React + TypeScript provides the workspace, rich-text editor surface, and account
 
 See [AI_WORKFLOW.md](AI_WORKFLOW.md) for tools, iteration choices, and verification. Automated coverage lives in `server/documentRules.test.ts` and covers authorization, validation, sanitization, and Markdown import behavior.
 
+## Vercel setup
+
+`index.ts` is the Vercel Express entrypoint; it serves the built SPA and the same health, OAuth, and tRPC routes as the local server. `vercel.json` packages `dist/public` with the function. Use Node 20+, `pnpm install --frozen-lockfile`, and `pnpm build`. The runtime requires an encrypted `DATABASE_URL` pointing to a MySQL service reachable from Vercel, with this project’s schema migrations already applied. Do not commit credentials. The demo identity switcher is for assessment review, not for sensitive documents or production authentication.
+
+Source repository: [github.com/aadibhaskaruni/docnest-workspace](https://github.com/aadibhaskaruni/docnest-workspace) (private).
+
 ## Deployment and submission
 
 Live product: **[add confirmed published URL]**
